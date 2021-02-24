@@ -1,4 +1,4 @@
-Start Here
+# Start Here
 * [Home](https://github.com/WSU-4110/Notely/wiki)
 
 # Scrum Meetings
