@@ -10,4 +10,4 @@
 # Scrum Meetings
 * [2/23/2021](https://github.com/WSU-4110/Notely/wiki/Scrum-Meeting-2-23-2021)
 * [3/2/2021](https://github.com/WSU-4110/Notely/wiki/Scrum-Meeting-3-2-2021)
-* [3/3/2021]()
+* [3/3/2021](https://github.com/WSU-4110/Notely/wiki/Scrum-Meeting---3-3-2021)
