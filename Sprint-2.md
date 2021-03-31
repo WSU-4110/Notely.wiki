@@ -1,4 +1,3 @@
-# Sprint 2
 > ### Sheev 
 > >  1.  Settings Menu - Complete
 > >  2. Drawer Buttons for settings - Sidelined
