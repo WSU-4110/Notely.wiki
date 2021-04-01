@@ -2,7 +2,6 @@
 * [Home](https://github.com/WSU-4110/Notely/wiki)
 
 # Sprint Plans
-* [Sprint 1]()
 * [Sprint 2](https://github.com/WSU-4110/Notely/wiki/Sprint-2)
 * [Sprint 3](https://github.com/WSU-4110/Notely/wiki/Sprint-3)
 
