@@ -17,3 +17,4 @@
 * [3/10/2021](https://github.com/WSU-4110/Notely/wiki/Scrum-3-10-2021)
 * [3/17/2021](https://github.com/WSU-4110/Notely/wiki/Scrum-3-17-2021)
 * [3/30/2021](https://github.com/WSU-4110/Notely/wiki/Scrum-3-30-2021)
+* [4/6/2021](https://github.com/WSU-4110/Notely/wiki/Scrum-4-6-2021)
