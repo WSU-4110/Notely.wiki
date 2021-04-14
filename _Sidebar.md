@@ -1,5 +1,6 @@
 # Start Here
 * [Home](https://github.com/WSU-4110/Notely/wiki)
+* [Readme](https://github.com/WSU-4110/Notely/blob/master/README.md)
 
 # Sprint Plans
 * [Sprint 2](https://github.com/WSU-4110/Notely/wiki/Sprint-2)
