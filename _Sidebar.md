@@ -24,5 +24,6 @@
 * [4/13/2021](https://github.com/WSU-4110/Notely/wiki/Scrum-4-13-2021)
 
 # Misc
+* [SRS Document](https://github.com/WSU-4110/Notely/blob/master/NotelySRS.pdf)
 * [Product Backlog](https://github.com/WSU-4110/Notely/wiki/Product-Backlog)
 * [Bug Log](https://github.com/WSU-4110/Notely/wiki/Bug-Log)
