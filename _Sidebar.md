@@ -2,6 +2,7 @@
 * [Home](https://github.com/WSU-4110/Notely/wiki)
 * [Readme](https://github.com/WSU-4110/Notely/blob/master/README.md)
 * [Product Backlog](https://github.com/WSU-4110/Notely/wiki/Product-Backlog)
+* [Bug Log](https://github.com/WSU-4110/Notely/wiki/Bug-Log)
 
 # Sprint Plans
 * [Sprint 1](https://github.com/WSU-4110/Notely/wiki/Sprint-1)
