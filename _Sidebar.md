@@ -23,6 +23,6 @@
 * [4/6/2021](https://github.com/WSU-4110/Notely/wiki/Scrum-4-6-2021)
 * [4/13/2021](https://github.com/WSU-4110/Notely/wiki/Scrum-4-13-2021)
 
-#Misc
+# Misc
 * [Product Backlog](https://github.com/WSU-4110/Notely/wiki/Product-Backlog)
 * [Bug Log](https://github.com/WSU-4110/Notely/wiki/Bug-Log)
