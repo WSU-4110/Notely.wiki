@@ -11,7 +11,7 @@
 # Sprint Retrospectives
 * [Sprint 1 Retro](https://github.com/WSU-4110/Notely/wiki/Sprint-1-Retrospective)
 * [Sprint 2 Retro](https://github.com/WSU-4110/Notely/wiki/Sprint-2-Retrospective)
-* [Sprint 3 Retro]()
+* [Sprint 3 Retro](https://github.com/WSU-4110/Notely/wiki/Sprint-3-Retrospective)
 
 # Scrum Meetings
 * [2/23/2021](https://github.com/WSU-4110/Notely/wiki/Scrum-Meeting-2-23-2021)
